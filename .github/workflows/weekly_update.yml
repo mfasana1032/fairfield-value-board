@@ -2,7 +2,7 @@ name: Weekly Value Board Update
 
 on:
   schedule:
-    - cron: "23 11 * * 2"
+    - cron: "23 17 * * 2"   # every Tuesday, 11:23 AM Central (17:23 UTC)
   workflow_dispatch: {}
 
 permissions:
